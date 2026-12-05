@@ -2,7 +2,7 @@
 
 A desktop grid bot for spot and futures on Binance, Bybit and OKX. Set a price range, choose how many levels you want, and the app keeps the orders in place while you do something else. It runs locally on Windows and keeps your API keys on your own machine.
 
-[![Release](https://img.shields.io/github/v/release/nordbyte/crypto-grid-bot?color=2ea44f&label=release)](https://github.com/nordbyte/crypto-grid-bot/releases/latest)
+[![Release](https://img.shields.io/github/v/release/ObsidianPacker/crypto-grid-bot?color=2ea44f&label=release)](https://github.com/ObsidianPacker/crypto-grid-bot/releases/latest)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D6?logo=windows&logoColor=white)](https://github.com/nordbyte/crypto-grid-bot/releases/latest)
 
